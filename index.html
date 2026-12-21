@@ -44,6 +44,7 @@
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
+  [id]{scroll-margin-top:84px}
   @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none !important} }
   body{
     margin:0;
@@ -107,12 +108,12 @@
   .brand-text span{font-size:.82rem; color:var(--muted)}
   nav.main-nav{display:flex; gap:4px; align-items:center}
   nav.main-nav a{
-    text-decoration:none; font-weight:600; font-size:.92rem; padding:10px 9px; min-height:44px;
+    text-decoration:none; font-weight:600; font-size:.9rem; padding:10px 7px; min-height:44px; white-space:nowrap;
     display:inline-flex; align-items:center; border-radius:999px;
   }
   nav.main-nav a:hover{background:var(--surface-2)}
   .header-cta{min-height:44px; padding:10px 18px; font-size:.95rem}
-  @media (max-width:760px){ nav.main-nav{display:none} }
+  @media (max-width:1020px){ nav.main-nav{display:none} }
 
   /* Hero */
   .hero{background:var(--black); color:var(--on-dark)}
@@ -471,7 +472,8 @@
   .camp-video .video-thumb img{width:100%; aspect-ratio:16/9; object-fit:cover}
   .camp-src{margin-top:26px; color:var(--muted); font-size:.92rem}
   .camp-src a{color:var(--gold); font-weight:700; text-decoration:underline; text-underline-offset:3px}
-  .filiese{background:var(--black); color:var(--on-dark); border-radius:var(--radius); padding:30px; margin-top:44px}
+  .filiese{background:var(--black); color:var(--on-dark); border-radius:var(--radius); padding:30px; margin:0 0 30px; border:1px solid rgba(212,175,55,.55)}
+  .filiese p a{color:#f3d97a; font-weight:700; text-decoration:underline; text-underline-offset:3px}
   .filiese h3{font-size:clamp(1.8rem,4vw,2.5rem); margin-bottom:10px}
   .filiese p{color:var(--on-dark-muted); max-width:68ch}
   .filiese p strong{color:#fff}
@@ -606,6 +608,7 @@
       <a href="#trajetoria">Trajetória</a>
       <a href="#ibjjf">Credenciais</a>
       <a href="#campeonatos">Campeonatos</a>
+      <a href="#filie-se">Filie-se</a>
       <a href="#videos">Vídeos</a>
       <a href="#duvidas">Dúvidas</a>
       <a href="#ti">T.I. e IA</a>
@@ -1042,6 +1045,18 @@
         <h2>Campeonatos: IBJJF, CBJJ, AJP e ADCC</h2>
         <p>Calendário conferido em 21/12/2026 nas páginas oficiais das federações e nas fontes citadas no fim da seção — gi (com kimono) e no-gi (sem kimono). Onde já teve luta, a gente traz a informação e a imagem do YouTube aqui embaixo. Data que a federação ainda não publicou está marcada como tal, sem chute.</p>
       </div>
+
+      <div class="filiese" id="filie-se">
+        <h3>Filie-se nas federações</h3>
+        <p>Cada botão leva <strong>direto à página oficial de filiação/cadastro de atleta</strong> da federação — é lá que ficam carteirinha, ranking e inscrição nos campeonatos. A <strong>Academia Franklin Almeida já é registrada na CBJJ, nº 16540</strong>: aluno daqui compete pela academia. Na AJP o caminho é a conta de atleta (nos eventos do Brasil não é exigida filiação) e no ADCC não há filiação: a inscrição é por evento, e o Mundial é por convite ou Trial. Dúvida sobre qual fazer? <a href="https://wa.me/5591984307299?text=Ol%C3%A1!%20Quero%20me%20filiar%20a%20uma%20federa%C3%A7%C3%A3o%20de%20jiu-jitsu%20e%20preciso%20de%20orienta%C3%A7%C3%A3o." target="_blank" rel="noopener">Chama no WhatsApp</a> que a gente orienta.</p>
+        <div class="filiese-btns">
+          <a class="btn btn-gold" href="https://cbjj.com.br/athletes/become-a-member" target="_blank" rel="noopener">Filie-se na CBJJ<small>Cadastro de atleta · cbjj.com.br</small></a>
+          <a class="btn btn-gold" href="https://ibjjf.com/athletes/become-a-member" target="_blank" rel="noopener">Filie-se na IBJJF<small>Cadastro de atleta · ibjjf.com</small></a>
+          <a class="btn btn-gold" href="https://ajptour.com/pt_BR/auth/login" target="_blank" rel="noopener">Conta de atleta AJP Tour<small>Criar conta / entrar · ajptour.com</small></a>
+          <a class="btn btn-gold" href="https://adcombat.com" target="_blank" rel="noopener">ADCC — eventos e inscrição<small>Inscrição por evento · adcombat.com</small></a>
+        </div>
+      </div>
+
       <div class="camp-filters" role="group" aria-label="Filtrar campeonatos por federação ou modalidade">
         <button class="camp-filter" type="button" data-filter="all" aria-pressed="true">Todos</button>
         <button class="camp-filter" type="button" data-filter="gi" aria-pressed="false">Gi · com kimono</button>
@@ -1115,17 +1130,6 @@
           <span class="video-body"><span class="traj-belt">ADCC · No-Gi</span><h3>Melhores momentos do Mundial ADCC 2026 (Cracóvia)</h3><span class="video-author">Canal FloGrappling no YouTube</span><span class="video-watch">Assistir no YouTube →</span></span>
         </a></div>
       <p class="camp-src">Fontes conferidas em 21/12/2026: <a href="https://rollbook.app/blog/ibjjf-2027-schedule-calendar/" target="_blank" rel="noopener">calendário IBJJF 2027</a> · <a href="https://cbjj.com.br/events/campeonato-sul-brasileiro-de-jiu-jitsu-2027" target="_blank" rel="noopener">Sul-Brasileiro na CBJJ</a> · <a href="https://ajptour.com/pt_BR" target="_blank" rel="noopener">calendário oficial AJP</a> · <a href="https://adcombat.com/adcc-events/adcc-singapore-open-2027/" target="_blank" rel="noopener">ADCC Singapore Open</a>. Antes de viajar ou se inscrever, confirme data e local na página oficial do evento.</p>
-
-      <div class="filiese" id="filie-se">
-        <h3>Filie-se</h3>
-        <p>O atleta se filia <strong>direto no site oficial de cada federação</strong> — é lá que ficam carteirinha, ranking e inscrição nos campeonatos. A <strong>Academia Franklin Almeida já é registrada na CBJJ, nº 16540</strong>: aluno daqui compete pela academia. Dúvida sobre qual filiação fazer? Chama no WhatsApp que a gente orienta.</p>
-        <div class="filiese-btns">
-          <a class="btn btn-gold" href="https://ibjjf.com" target="_blank" rel="noopener">IBJJF<small>ibjjf.com</small></a>
-          <a class="btn btn-gold" href="https://cbjj.com.br" target="_blank" rel="noopener">CBJJ<small>cbjj.com.br</small></a>
-          <a class="btn btn-gold" href="https://ajptour.com/pt_BR" target="_blank" rel="noopener">AJP Tour<small>ajptour.com</small></a>
-          <a class="btn btn-gold" href="https://adcombat.com" target="_blank" rel="noopener">ADCC<small>adcombat.com</small></a>
-        </div>
-      </div>
 
       <div class="rules" id="regras">
         <h3>Estude as regras antes de competir</h3>
